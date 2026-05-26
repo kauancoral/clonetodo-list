@@ -1,3 +1,4 @@
+// Funcionalidade de remover tarefa - Issue #1
 function addTask() {
   const input = document.getElementById("taskInput");
   const taskText = input.value;
